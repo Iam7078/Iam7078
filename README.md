@@ -4,6 +4,8 @@ Frontend developer from Indonesia. I studied car engines before computers, and I
 
 **Start here:** [Breakpoint](https://breakpoint.iamnotfound.app), a portfolio you can resize by hand.
 
+[![Breakpoint, with its orange edge sweeping the page from light to dark](breakpoint.webp)](https://breakpoint.iamnotfound.app)
+
 | Project | What it is |
 | --- | --- |
 | [Pasar Malam](https://pasar-malam.iamnotfound.app) | A night market with eight rides you can play |
