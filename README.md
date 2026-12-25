@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ilham Mahfuri
 
-<!--
-**Iam7078/Iam7078** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer from Indonesia. I studied car engines before computers, and I still take things apart to see how they run.
 
-Here are some ideas to get you started:
+**Start here:** [Breakpoint](https://breakpoint.iamnotfound.app), a portfolio you can resize by hand.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+| --- | --- |
+| [Pasar Malam](https://pasar-malam.iamnotfound.app) | A night market with eight rides you can play |
+| [IAM Cinema](https://iam-cinema.iamnotfound.app) | Sit in a cinema seat in 3D before you book it |
+| [IAMSTORE](https://ecommerce-shoes.iamnotfound.app) | A demo shoe store with checkout and an admin |
+| [Soto Bang Toni](https://soto-ayam-semarang.iamnotfound.app) | A soto stall website with WhatsApp orders |
+
+Most of my code is private. Happy to walk you through any of it.
+
+React · TypeScript · Tailwind CSS · Three.js · Postgres
+
+[iamnotfound.app](https://iamnotfound.app) · [LinkedIn](https://www.linkedin.com/in/ilham-mahfuri) · ilhammahfuri9@gmail.com
